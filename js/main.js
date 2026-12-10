@@ -175,4 +175,27 @@
       });
     }
   }
+
+  // 6. Low-Bandwidth Click-to-Load YouTube Tutorial Playlist
+  document.querySelectorAll("[data-load-playlist]").forEach(function (trigger) {
+    trigger.addEventListener("click", function () {
+      const playlistId = trigger.getAttribute("data-load-playlist");
+      const container = trigger.closest(".video-aspect");
+      if (!playlistId || !container) return;
+
+      const iframe = document.createElement("iframe");
+      iframe.src =
+        "https://www.youtube-nocookie.com/embed/videoseries?list=" +
+        encodeURIComponent(playlistId) +
+        "&autoplay=1&rel=0";
+      iframe.title = "Kagarko Youth Digital Skills Initiative — YouTube Tutorial Playlist";
+      iframe.allow =
+        "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+      iframe.allowFullscreen = true;
+      iframe.referrerPolicy = "strict-origin-when-cross-origin";
+
+      container.innerHTML = "";
+      container.appendChild(iframe);
+    });
+  });
 })();

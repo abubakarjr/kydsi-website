@@ -29,6 +29,7 @@ kydsi-website/
 
 - **Hub Location:** Online (Google Classroom, Google Meet, Google Chat & WhatsApp)
 - **Official WhatsApp Group:** https://chat.whatsapp.com/JxaKcUhZ4Xp0vdQtb5sSaK?s=sw&p=a&iam=2
+- **Official YouTube Tutorial Playlist:** https://youtube.com/playlist?list=PLMl7TWJPTSjo&si=b7BdL6furshDRm2d
 - **Official Email:** kydsi.academy@gmail.com
 - **Coordinator WhatsApp:** +234 803 809 8851
 

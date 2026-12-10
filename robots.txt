@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://kydsi.org.ng/sitemap.xml
+Sitemap: https://mseventysixtravels.com.ng/sitemap.xml

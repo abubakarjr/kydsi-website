@@ -35,4 +35,4 @@ kydsi-website/
 
 ## Deployment
 
-Zero build tools required. Deploy directly to **GitHub Pages**, **Vercel**, **Netlify**, or any static web host.
+Zero build tools required. Deploy directly to **Vercel**.
